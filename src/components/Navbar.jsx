@@ -26,7 +26,8 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Projects', href: '#projects', icon: Code2 },
-    { name: 'Interactive Demos', href: '#demos', icon: Sparkles },
+    { name: 'GitHub Stats', href: '#github-stats', icon: Layers },
+    { name: 'Demos', href: '#demos', icon: Sparkles },
     { name: 'Experience', href: '#experience', icon: Briefcase },
     { name: 'Skills', href: '#skills', icon: Layers },
     { name: 'Achievements', href: '#achievements', icon: GraduationCap },

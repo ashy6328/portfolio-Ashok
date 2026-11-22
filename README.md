@@ -1,8 +1,34 @@
+<div align="center">
+
 # Ashok Saini — Portfolio
 
-Modern, high-performance portfolio engineered with **React 19, Vite, Three.js (WebGL), and Tailwind CSS**. Features dark glassmorphism aesthetics, real-time 3D particle constellations, interactive algorithmic and machine learning micro-simulators, verified GitHub repository showcases, and competitive programming telemetry.
+[![Live Production](https://img.shields.io/badge/Production-Live_on_Vercel-000?style=for-the-badge&logo=vercel&logoColor=06b6d4)](https://portfolio-ashok-six.vercel.app)
+[![React 19](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Three.js](https://img.shields.io/badge/Three.js-WebGL-black?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-ashy6328-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashy6328)
 
-Live Production URL: Deployed on Vercel Edge Network.
+Modern, high-performance developer portfolio engineered with **React 19, Vite, Three.js (WebGL), and Tailwind CSS**. Features dark glassmorphism aesthetics, real-time 3D particle constellations, interactive algorithmic and machine learning micro-simulators, verified GitHub repository showcases, and competitive programming telemetry.
+
+🌐 **Live Production Deployment:** [https://portfolio-ashok-six.vercel.app](https://portfolio-ashok-six.vercel.app)
+
+</div>
+
+---
+
+### 📊 GitHub & Algorithmic Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ashy6328&show_icons=true&theme=tokyonight&hide_border=true&bg_color=030712&title_color=06b6d4&text_color=94a3b8&icon_color=38bdf8" height="175" alt="Ashok's GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ashy6328&theme=tokyonight&hide_border=true&background=030712&ring=06b6d4&fire=06b6d4&currStreakNum=06b6d4&sideNums=38bdf8&sideLabels=94a3b8" height="175" alt="Ashok's GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashy6328&layout=compact&theme=tokyonight&hide_border=true&bg_color=030712&title_color=06b6d4&text_color=94a3b8" height="175" alt="Top Languages" />
+<img src="https://leetcard.jacoblin.cool/ashok6328?theme=dark&font=Inter" height="175" alt="LeetCode Stats" />
+
+</div>
 
 ---
 
@@ -65,6 +91,8 @@ Live Production URL: Deployed on Vercel Edge Network.
 
 ---
 
-## 📄 License & Attribution
+## 📄 Author
 
-Designed and engineered by Ashok Saini.
+Designed and engineered by **Ashok Saini**.
+- GitHub: [@ashy6328](https://github.com/ashy6328)
+- LinkedIn: [Ashok Saini](https://linkedin.com/in/ashok-saini-354411256/)
